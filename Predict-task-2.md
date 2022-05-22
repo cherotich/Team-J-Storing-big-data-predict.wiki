@@ -18,6 +18,8 @@ Welcome to the Team-J-Storing-big-data-predict task 2
 
 ## Step 5: Add Alerts for Lambda Failures
 
+[Amazon SNS tutorial](https://docs.aws.amazon.com/sns/latest/dg/sns-getting-started.html)
+
 
 
 ## Step 6: Connect AWS Kinesis Firehose to Streaming Service
