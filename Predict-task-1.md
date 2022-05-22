@@ -6,7 +6,8 @@ Welcome to the Team-J-Storing-big-data-predict task 1
 
 ## Step 2: Provisioning Infrastructure
 
-[https://docs.aws.amazon.com/firehose/latest/dev/controlling-access.html](Controlling Access with Amazon Kinesis Data Firehose)
+[Controlling Access with Amazon Kinesis Data Firehose](https://docs.aws.amazon.com/firehose/latest/dev/controlling-access.html)
+
 
 
 
