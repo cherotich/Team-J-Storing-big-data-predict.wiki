@@ -20,6 +20,8 @@ Welcome to the Team-J-Storing-big-data-predict task 2
 
 [Amazon SNS tutorial](https://docs.aws.amazon.com/sns/latest/dg/sns-getting-started.html)
 
+[Using Lambda Function with Amazon SNS](https://www.tutorialspoint.com/aws_lambda/aws_lambda_using_lambda_function_with_amazon_sns.htm)
+
 
 
 ## Step 6: Connect AWS Kinesis Firehose to Streaming Service
