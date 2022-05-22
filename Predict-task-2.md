@@ -23,6 +23,7 @@ Welcome to the Team-J-Storing-big-data-predict task 2
 ## Step 6: Connect AWS Kinesis Firehose to Streaming Service
 
 [Creating the Kinesis Data Firehose delivery stream](https://docs.aws.amazon.com/sns/latest/dg/firehose-example-create-delivery-stream.html)
+[Writing to Kinesis Data Firehose Using the AWS SDK](https://docs.aws.amazon.com/firehose/latest/dev/writing-with-sdk.html)
 
 
 ## Step 7: Test your Streaming Pipeline
