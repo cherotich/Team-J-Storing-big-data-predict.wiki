@@ -32,6 +32,8 @@ Welcome to the Team-J-Storing-big-data-predict task 2
 
 [Allow Public Read access to an AWS S3 Bucket](https://bobbyhadz.com/blog/aws-s3-allow-public-read-access#:~:text=To%20allow%20public%20read%20access%20to%20an%20S3%20bucket%3A&text=In%20the%20Permissions%20tab%20scroll,files%20in%20your%20S3%20bucket.)
 
+[Example: Writing to Kinesis Data Firehose](https://docs.aws.amazon.com/kinesisanalytics/latest/java/get-started-exercise-fh.html)
+
 
 ## Step 7: Test your Streaming Pipeline
 
