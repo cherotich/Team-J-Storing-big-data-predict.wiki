@@ -2,6 +2,8 @@ Welcome to the Team-J-Storing-big-data-predict task 1
 
 ## Part-1: Establishing an On-Premise Source Connection
 
+[Step 2: Create a Key Pair](https://docs.aws.amazon.com/servicecatalog/latest/adminguide/getstarted-keypair.html)
+
 
 
 ## Step 2: Provisioning Infrastructure
