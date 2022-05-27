@@ -12,6 +12,9 @@ Welcome to the Team-J-Storing-big-data-predict task 1
 
 ## Step 3: Setting Up a File Gateway
 
+[Connect to your Windows instance](https://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/connecting_to_windows_instance.html)
+
+[Connect to your Windows instance using RDP](https://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/connecting_to_windows_instance.html#connect-rdp)
 
 
 ## Step 4: Configuring and Mounting the NFS File Share
