@@ -16,6 +16,9 @@ Welcome to the Team-J-Storing-big-data-predict task 1
 
 [Connect to your Windows instance using RDP](https://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/connecting_to_windows_instance.html#connect-rdp)
 
+[Install chrome using command prompt](https://www.snel.com/support/install-chrome-in-windows-server/)
+
+
 
 ## Step 4: Configuring and Mounting the NFS File Share
 
