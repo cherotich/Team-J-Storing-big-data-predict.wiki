@@ -10,7 +10,7 @@ Welcome to the Team-J-Storing-big-data-predict task 2
 
 ## Step 3: Setting Up a Streaming Source
 
-[add seconds to current time python](https://www.codegrepper.com/code-examples/python/add+seconds+to+current+time+python)
+[Add seconds to current time in python](https://www.codegrepper.com/code-examples/python/add+seconds+to+current+time+python)
 
 
 ## Step 4: Configuring a Lambda Trigger
